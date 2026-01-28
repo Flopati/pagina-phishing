@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Entrenamiento de Seguridad - Romovil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: #f0f2f5;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: #2c3e50;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .card {
+            max-width: 500px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border-top: 6px solid #e67e22;
+        }
+        .header {
+            padding: 40px 30px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+            color: #1a202c;
+            line-height: 1.3;
+        }
+        .tag {
+            background: #fff3e0;
+            color: #e67e22;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .content {
+            padding: 0 35px 35px;
+        }
+        .message {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 25px;
+        }
+        .clues-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        .clues-box h3 {
+            margin-top: 0;
+            font-size: 14px;
+            color: #2d3748;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .clue-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        .clue-item span {
+            margin-right: 10px;
+            font-size: 16px;
+        }
+        .cta {
+            text-align: center;
+        }
+        .btn {
+            display: block;
+            background: #1a202c;
+            color: #fff;
+            padding: 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-1px);
+            background: #2d3748;
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #a0aec0;
+            text-align: center;
+        }
+        .footer a { color: #718096; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="tag">EJERCICIO DE SEGURIDAD</div>
+            <h1>Podría haber sido real, <br>pero estamos entrenando.</h1>
+        </div>
+        
+        <div class="content">
+            <div class="message">
+                Hola, no te preocupes. Esta página es parte de un <strong>ejercicio de concienciación</strong> de Romovil junto a Grupo Tecon. El objetivo no es vigilarte, sino prepararnos todos para proteger los datos del concesionario.
+            </div>
+
+            <div class="clues-box">
+                <h3>¿Cómo podrías haberlo detectado?</h3>
+                <div class="clue-item">
+                    <span>🔍</span> 
+                    <div><strong>El dominio:</strong> El enlace venía de <em>empleados-novedades.es</em>, que no es un dominio oficial de nuestra red.</div>
+                </div>
+                <div class="clue-item">
+                    <span>📩</span> 
+                    <div><strong>El remitente:</strong> Aunque parecía el nombre de "María", la dirección de envío era externa a nuestra organización.</div>
+                </div>
+                <div class="clue-item">
+                    <span>🔗</span> 
+                    <div><strong>El pretexto:</strong> El tema visualizar "Catálogos" puede ser un cebo muy común para capturar claves.</div>
+                </div>
+            </div>
+
+            <div class="cta">
+                <p style="font-size: 13px; color: #718096; margin-bottom: 15px;">La ciberseguridad la hacemos entre todos. Échale un ojo a esta guía rápida:</p>
+                <a class="btn" href="https://www.incibe.es/ciudadania/formacion/infografias/como-identificar-un-correo-electronico-malicioso" target="_blank">
+                    Cómo detectar engaños en el futuro
+                </a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
